@@ -23,8 +23,8 @@ describe('ManageTiers', () => {
   beforeEach(async () => {
     characterServiceSpy.getCharacters.and.returnValue(of([]));
     characterServiceSpy.getDefaultCharacters.and.returnValue(of([]));
-    characterServiceSpy.getAllowedTiersForStatus.and.returnValue([1, 2, 3, 4]);
-    characterServiceSpy.getDefaultTierForStatus.and.returnValue(4);
+    characterServiceSpy.getAllowedTiersForStatus.and.returnValue([1, 2, 3, 4, 5]);
+    characterServiceSpy.getDefaultTierForStatus.and.returnValue(5);
     characterServiceSpy.isTierValidForStatus.and.returnValue(true);
 
     await TestBed.configureTestingModule({

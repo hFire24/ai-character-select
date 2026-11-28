@@ -10,7 +10,8 @@
       [class.retired]="character.status === 'retired'"
       [class.tier-1]="character.tier === 1"
       [class.tier-2]="character.tier === 2"
-      [class.tier-3]="character.tier === 3">
+      [class.tier-3]="character.tier === 3"
+      [class.tier-4]="character.tier === 4">
       {{ character.shortName }}
     </span>
     @if (showChatInfo && timestamp) {
@@ -30,7 +31,7 @@
       @for (tier of allowedTiers; track tier) {
         <button type="button" [class]="'tier-option tier-' + tier" [class.selected]="character.tier === tier"
           [attr.aria-label]="'Tier ' + tier" (click)="updateTier(tier, $event)">
-          {{ tier < 4 ? '★' : '☆' }}
+          {{ tier <= 4 ? '★' : '☆' }}
         </button>
       }
     </div>

@@ -207,9 +207,8 @@ export class CharacterService {
   getDefaultTierForStatus(status: string): number {
     switch (status.toLowerCase()) {
       case 'active':
-        return 4;
-      case 'inactive':
         return 5;
+      case 'inactive':
       case 'side':
         return 6;
       case 'retired':
@@ -225,9 +224,9 @@ export class CharacterService {
   getAllowedTiersForStatus(status: string): number[] {
     switch (status.toLowerCase()) {
       case 'active':
-        return [1, 2, 3, 4];
+        return [1, 2, 3, 4, 5];
       case 'inactive':
-        return [5, 6];
+        return [6];
       case 'retired':
         return [7, 8, 9];
       case 'side':

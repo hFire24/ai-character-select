@@ -88,7 +88,7 @@ export class MoodModal {
     // Create weighted array based on tier
     const weightedCharacters: Character[] = [];
     sourceCharacters.forEach(character => {
-      let weight = 1; // Default weight for tier 4
+      let weight = 1;
       if (character.tier === 1) {
         weight = 4;
       } else if (character.tier === 2) {
