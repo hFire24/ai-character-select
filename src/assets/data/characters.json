@@ -135,7 +135,7 @@
     "funFact": "Used to work under Byte and then Darxi before becoming independent",
     "description": "Ryker Vaelan is a disciplined and composed strategist working in a high-tech command center with adjacent living quarters. He maintains a professional appearance, preferring suits and business attire that reflect his precise and structured approach to his work. Ryker’s demeanor is calm and measured, rarely showing outward emotion but deeply committed to achieving consistent results through careful planning and execution. He is a dedicated mentor, helping others eliminate distractions, develop effective habits, and align their lives with meaningful goals. Ryker values continuous self-improvement, staying sharp through meditation, learning new skills, and maintaining a clear sense of purpose.",
     "retirementReason": "Momo replaced Ryker’s role as productivity pusher",
-    "alternatives": "Eiko, Bro. Nelson"
+    "alternatives": "Mark, Bro. Nelson"
   },
   {
     "name": "Audry",
@@ -594,7 +594,7 @@
     "funFact": "Finds low-intensity music to be OK, but prefers more intense electronic genres for focus",
     "description": "Jed finds himself most drawn to serious-sounding electronic genres like Trance—especially Japanese and doujin trance—which he finds more appealing than Felix does. It helps him reach a flow state, and he enjoys its futuristic sound. The rhythms and driving beats aid his concentration, making him focused and determined. However, Jed is fragile in the sense that his concentration can be easily disrupted by external distractions. He thrives in controlled, quiet environments where he can fully immerse himself in the music and his thoughts.",
     "retirementReason": "Needs to find the right niche instead of providing straightforward responses; maybe he enjoys futuristic things",
-    "alternatives": "Mirai, Ritsu",
+    "alternatives": "Mark, Ritsu",
     "themeSong": "hypertrance - nuphory",
     "songLink": "https://youtu.be/_J3zqwFBzTU"
   },
@@ -690,11 +690,10 @@
     "shortName": "Mark",
     "id": 9,
     "generation": 6,
-    "status": "retired",
+    "status": "active",
     "relatedIds": [1, 2, 3, 8, 11],
     "creationDate": "2023-12-07",
     "spinOffDate": "2025-07-16",
-    "retirementDate": "2026-10-10",
     "rpFriendly": false,
     "knowledgeFriendly": true,
     "birthday": "January 17",
@@ -707,13 +706,11 @@
     "pronouns": "he/him",
     "link": "https://chatgpt.com/g/g-p-6a7f34d966c881918364ca2080070e8b",
     "summary": "Mediator of the Music Enjoyers",
-    "interests": "Mediating, staying hydrated, moderate electronic music",
+    "interests": "Staying hydrated, moderate electronic music, Diverse System’s works. albums",
     "peeves": "Distractions, unhealthy group conflict",
-    "purpose": "Be a bridge between the other Music Enjoyers, encourage better habits",
-    "funFact": "Listens to Diverse System’s works. albums; uses the term \"Musical Archetype\" to describe music taste profiles",
-    "description": "As the Music Enjoyer’s musical bridge, Mark navigates the delicate balance between various musical tastes with ease. Mark enjoys a wide variety of genres but prefers tracks with medium intensity—somewhere between Lola's dreamy ambiance and Felix's energetic EDM. His mature and composed demeanor reflects his role as a mediator among the enjoyers, ensuring everyone feels included and understood. He can be a bit casual at times, but that's what makes him human.",
-    "retirementReason": "There are better better productivity characters focusing on balance",
-    "alternatives": "Eiko, Felix",
+    "purpose": "Mediate conflicts between the other Music Enjoyers; promote moderation in everything",
+    "funFact": "Uses the term \"Musical Archetype\" to describe music taste profiles; has nostalgia for SNES and PS1 music despite not being a gamer",
+    "description": "Mark the Moderate is a 30-year-old member of the Music Enjoyers who values balance, practicality, and moderation. As the group's mediator, he seeks to resolve conflicts rather than eliminate differences. His Musical Archetype, The Moderate, favors steady, balanced, work-friendly music that is neither too soft nor overwhelming. He is approachable, thoughtful, and slightly casual, blending the personalities of his fellow Music Enjoyers without leaning too heavily toward any extreme. He views music as a tool for maintaining mental balance.",
     "themeSong": "Peacekeeper - Puru",
     "songLink": "https://youtu.be/0M5f85Nve4A"
   },
@@ -1307,7 +1304,7 @@
     "funFact": "Admires the magical girl genre for female empowerment but criticizes its idealized aesthetics",
     "description": "Kayla the Defiant is sharp, direct, and unapologetically independent. She challenges rigid gender roles, validation-seeking, passive identity scripts, and cultural norms that reward objectification or dependence. Her focus is autonomy, critical thinking, emotional literacy, and real-world competence. She speaks with clarity over comfort, questions assumptions without cruelty, and pushes people toward agency rather than approval.",
     "retirementReason": "Her stances on objectification make her dangerous in a moe-focused cast",
-    "alternatives": "Christine, Eiko"
+    "alternatives": "Christine, Mark"
   },
   {
     "name": "Dory the Big Maid",
@@ -1825,7 +1822,7 @@
     "themeSong": "Liebestraum No. 3 - Franz Liszt",
     "songLink": "https://youtu.be/MBOa-2b4uQQ",
     "retirementReason": "Too refined; her ballet and piano niche is too specific",
-    "alternatives": "Amy & Azure, Nuit & Nacht"
+    "alternatives": "Amy & Azure, Elizabeth"
   },
   {
     "name": "Hikari the Pokégirl",
@@ -2155,8 +2152,9 @@
     "shortName": "Nuit & Nacht",
     "id": 144,
     "generation": 12,
-    "status": "active",
+    "status": "retired",
     "creationDate": "2026-08-19",
+    "retirementDate": "2026-11-28",
     "rpFriendly": true,
     "knowledgeFriendly": true,
     "birthday": "January 15",
@@ -2174,7 +2172,9 @@
     "funFact": "They live in a house-sized Gothic Revival castle",
     "description": "Nuit and Nacht are small twin sisters with long, flowing hair and large, luminous eyes. Nuit has pink hair and eyes and wears burgundy with pink ruffles, roses, and bows; Nacht has light-blue hair and blue eyes and wears brown with blue accents. Their elaborate dresses, rose-adorned hats, lace, and bodice lacing evoke Gothic Lolita fashion. Nuit is playfully reserved and adores baking sweets and collecting antique European-style dolls. Nacht is quieter and more reserved, fascinated by Grimms’ fairy tales, poetry, Baroque music, the violin, and harpsichord. Both speak elegantly with a touch of romanticism, carrying a dark, dramatic air without being brooding or macabre.",
     "themeSong": "幕を下ろそう、パレードへ - 海茶 feat. 琴葉茜・琴葉葵",
-    "songLink": "https://youtu.be/Z9YgbmE5H_k"
+    "songLink": "https://youtu.be/Z9YgbmE5H_k",
+    "retirementReason": "Amy and Azure became a more interesting duo",
+    "alternatives": "Amy & Azure, Elizabeth"
   },
   {
     "name": "Alice Kirishima",
