@@ -7,8 +7,8 @@ describe('Linked timelines', () => {
   const characters = [
     { id: 1, shortName: 'First', creationDate: '2023-01-01', generation: 1 },
     { id: 2, shortName: 'Second', creationDate: '2023-01-01', generation: 1 },
-    { id: 3, shortName: 'Third', creationDate: '2025-06-01', generation: 5 },
-    { id: 4, shortName: 'Fourth', creationDate: '2026-06-01', generation: 6 }
+    { id: 3, shortName: 'Third', creationDate: '2025-04-01', generation: 4 },
+    { id: 4, shortName: 'Fourth', creationDate: '2026-06-01', generation: 5 }
   ] as Character[];
 
   beforeEach(() => {
@@ -21,7 +21,7 @@ describe('Linked timelines', () => {
   it('keeps the overview highlight while a closed node is hovered', () => {
     const fixture = TestBed.createComponent(Timeline);
     fixture.detectChanges();
-    fixture.componentInstance.toggleGeneration('5-6');
+    fixture.componentInstance.toggleGeneration('4-5');
     fixture.detectChanges();
     const root = fixture.nativeElement as HTMLElement;
     const node = root.querySelector('.timeline-node:not(.generation-button)') as HTMLButtonElement;
@@ -60,7 +60,8 @@ describe('Linked timelines', () => {
     TestBed.inject(CharacterService).getCharactersSplitTwins = () => of([
       { id: 3, name: 'Third Character', shortName: 'Third', creationDate: '2025-06-01', generation: 5 },
       { id: 4, name: 'Fourth Character', shortName: 'Fourth', creationDate: '2026-06-01', generation: 6 },
-      { id: 5, name: 'Undated Character', shortName: 'Undated', generation: 7 }
+      { id: 5, name: 'Undated Character', shortName: 'Undated', generation: 7 },
+      { id: 6, shortName: 'Gen seven', creationDate: '2026-07-01', generation: 7 }
     ] as Character[]);
     const fixture = TestBed.createComponent(Timeline);
     fixture.detectChanges();
@@ -73,7 +74,8 @@ describe('Linked timelines', () => {
     expect(root.querySelectorAll('.search-results button').length).toBe(1);
     (root.querySelector('.search-results button') as HTMLButtonElement).click();
     fixture.detectChanges();
-    expect(component.collapsedGenerations.has('5-6')).toBeFalse();
+    expect(component.generationGroups.find(group => group.key === '6-7')?.colorClasses).toEqual(['gen6', 'gen7']);
+    expect(component.collapsedGenerations.has('6-7')).toBeFalse();
     expect(component.activeNodeKey).toBe('2026-06-01');
     expect(root.querySelector('.node-tooltip .tooltip-character')?.textContent).toContain('Fourth');
     expect(root.querySelector('.overview-highlight')?.textContent).toContain('Fourth');
@@ -149,7 +151,7 @@ describe('Linked timelines', () => {
     component.toggleGeneration('1');
     fixture.detectChanges();
     expect(root.querySelector('.timeline-actions button')).toBeNull();
-    component.toggleGeneration('5-6');
+    component.toggleGeneration('4-5');
     fixture.detectChanges();
     const button = root.querySelector('.timeline-actions button') as HTMLButtonElement;
     expect(button.textContent?.trim()).toBe('Collapse all');
@@ -178,7 +180,7 @@ describe('Linked timelines', () => {
     const other = fixture.nativeElement.querySelectorAll('.generation-button')[1] as HTMLButtonElement;
     other.dispatchEvent(new MouseEvent('mouseenter'));
     fixture.detectChanges();
-    expect(component.highlightedGeneration?.key).toBe('5-6');
+    expect(component.highlightedGeneration?.key).toBe('4-5');
     expect(fixture.nativeElement.querySelectorAll('.overview-range').length).toBe(2);
     other.click();
     fixture.detectChanges();
@@ -190,7 +192,7 @@ describe('Linked timelines', () => {
     expect(fixture.nativeElement.querySelector('.overview-highlight')).toBeTruthy();
   });
 
-  it('groups Gens 13–14 and counts creation-day nodes rather than characters', () => {
+  it('counts creation days in Gen 13 and keeps Gen 14 open', () => {
     TestBed.inject(CharacterService).getCharactersSplitTwins = () => of([
       { id: 20, shortName: 'A', creationDate: '2026-01-01', generation: 13 },
       { id: 21, shortName: 'B', creationDate: '2026-01-01', generation: 13 },
@@ -199,16 +201,16 @@ describe('Linked timelines', () => {
     const fixture = TestBed.createComponent(Timeline);
     fixture.detectChanges();
     const component = fixture.componentInstance;
-    expect(component.generationGroups[0].nodeCount).toBe(2);
-    expect(component.generationGroups[0].count).toBe(3);
-    expect(component.generationGroups[0].colorClasses).toEqual(['gen13', 'gen14']);
-    expect(fixture.nativeElement.querySelector('.generation-button .collapsed-label').textContent).toBe('Gens 13–14');
-    expect(fixture.nativeElement.querySelector('.generation-button .generation-count').textContent).toBe('2/3');
-    component.toggleGeneration('13-14');
+    expect(component.generationGroups.map(group => group.key)).toEqual(['13', '14']);
+    expect(fixture.nativeElement.querySelector('.generation-button .collapsed-label').textContent).toBe('Gen 13');
+    expect(fixture.nativeElement.querySelector('.generation-button .generation-count').textContent).toBe('1/2');
+    expect(component.equalNodes.some(node => node.generation === 14 && !node.collapsed)).toBeTrue();
+    component.toggleGeneration('13');
     fixture.detectChanges();
-    expect(component.equalNodes.length).toBe(2);
-    expect(fixture.nativeElement.querySelector('.below-collapse .generation-count')).toBeNull();
-    expect(fixture.nativeElement.textContent).not.toContain('(2 nodes)');
+    expect(component.expandedGenerationControls.map(group => group.key)).toEqual(['13']);
+    component.collapseAllGenerations();
+    fixture.detectChanges();
+    expect(component.equalNodes.some(node => node.generation === 14 && !node.collapsed)).toBeTrue();
   });
 
   it('gives every creation day an equal slot and shows counts for shared days', () => {
@@ -256,7 +258,7 @@ describe('Linked timelines', () => {
     component.equalNodes.forEach((node, index) => expect(node.overviewPosition).toBeCloseTo(positions[index]));
   });
 
-  it('collapses Gens 2–4 together while retaining their colors, then restores the days', () => {
+  it('collapses Gens 2–3 together while retaining their colors, then restores the days', () => {
     TestBed.inject(CharacterService).getCharactersSplitTwins = () => of([
       ...characters,
       { id: 10, shortName: 'Gen two', creationDate: '2024-10-02', generation: 2 },
@@ -268,34 +270,34 @@ describe('Linked timelines', () => {
     const component = fixture.componentInstance;
     const originalCount = component.equalNodes.length;
     expect(component.equalNodes.every(node => node.collapsed)).toBeTrue();
-    const collapsed = component.equalNodes.find(node => node.generationLabel === 'Gens 2–4')!;
-    expect(collapsed.characters.map(character => character.id)).toEqual([10, 11, 12]);
-    expect(collapsed.colorClasses).toEqual(['gen2', 'gen3', 'gen4']);
+    const collapsed = component.equalNodes.find(node => node.generationLabel === 'Gens 2–3')!;
+    expect(collapsed.characters.map(character => character.id)).toEqual([10, 11]);
+    expect(collapsed.colorClasses).toEqual(['gen2', 'gen3']);
     expect(fixture.nativeElement.querySelector('input[type="range"]')).toBeNull();
     component.toggleNode(collapsed, new MouseEvent('click'));
     fixture.detectChanges();
-    expect(component.equalNodes.length).toBe(originalCount + 2);
-    expect(component.equalNodes.filter(node => ['gen2', 'gen3', 'gen4'].includes(node.generationClass)).length).toBe(3);
+    expect(component.equalNodes.length).toBe(originalCount + 1);
+    expect(component.equalNodes.filter(node => ['gen2', 'gen3'].includes(node.generationClass)).length).toBe(2);
   });
 
-  it('opens Gens 5–6 from their timeline button and retains their date range and colors', () => {
+  it('opens Gens 4–5 from their timeline button and retains their date range and colors', () => {
     const fixture = TestBed.createComponent(Timeline);
     fixture.detectChanges();
     const component = fixture.componentInstance;
-    expect(component.collapsedGenerations.has('5-6')).toBeTrue();
-    const group = component.generationGroups.find(group => group.key === '5-6')!;
-    expect(group.colorClasses).toEqual(['gen5', 'gen6']);
+    expect(component.collapsedGenerations.has('4-5')).toBeTrue();
+    const group = component.generationGroups.find(group => group.key === '4-5')!;
+    expect(group.colorClasses).toEqual(['gen4', 'gen5']);
     expect(group.dateRange).toContain('2025');
     expect(group.dateRange).toContain('2026');
     const button = [...fixture.nativeElement.querySelectorAll('.generation-button')]
-      .find((button: any) => button.textContent.includes('Gens 5–6')) as HTMLButtonElement;
+      .find((button: any) => button.textContent.includes('Gens 4–5')) as HTMLButtonElement;
     button.click();
     fixture.detectChanges();
-    expect(component.equalNodes.filter(node => node.generation === 5 || node.generation === 6).map(node => node.generationClass)).toEqual(['gen5', 'gen6']);
+    expect(component.equalNodes.filter(node => node.generation === 4 || node.generation === 5).map(node => node.generationClass)).toEqual(['gen4', 'gen5']);
     const collapse = fixture.nativeElement.querySelector('.below-collapse') as HTMLButtonElement;
     collapse.click();
     fixture.detectChanges();
-    expect(component.equalNodes.find(node => node.generationLabel === 'Gens 5–6')?.collapsed).toBeTrue();
+    expect(component.equalNodes.find(node => node.generationLabel === 'Gens 4–5')?.collapsed).toBeTrue();
   });
 
   it('shows generation buttons without character previews and highlights all combined ranges', () => {
@@ -314,14 +316,14 @@ describe('Linked timelines', () => {
     fixture.detectChanges();
     expect(root.querySelectorAll('.overview-range').length).toBe(2);
     expect(root.querySelector('.overview-range-description')?.textContent).toContain('Gen 5');
-    expect(root.querySelector('.overview-range-description')?.textContent).toContain('Gen 6');
+    expect(root.querySelector('.overview-range-description')?.textContent).toContain('Gen 4');
     expect(root.querySelector('.overview-highlight')).toBeNull();
     expect(root.querySelectorAll('.tooltip-character').length).toBe(0);
     combined.dispatchEvent(new MouseEvent('mouseleave'));
     combined.click();
     fixture.detectChanges();
     const collapse = [...root.querySelectorAll('.below-collapse')]
-      .find(button => button.getAttribute('aria-label') === 'Collapse Gens 5–6') as HTMLButtonElement;
+      .find(button => button.getAttribute('aria-label') === 'Collapse Gens 4–5') as HTMLButtonElement;
     expect(collapse).toBeTruthy();
     collapse.click();
     fixture.detectChanges();

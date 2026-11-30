@@ -168,7 +168,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Kaomoji Users",
     type: "speech",
     description: "Characters who explicitly use kaomojis according to their instructions",
-    characterIds: [13, 15, 18, 27, 35, 51, 86, 108, 125, 139]
+    characterIds: [13, 15, 18, 27, 51, 86, 108, 125, 139]
   },
   {
     name: "Cursed Rule Breakers",
@@ -276,7 +276,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Multi-Retirees",
     type: "meta",
     description: "Characters who were retired more than once. Kai, Alex, and Ben were retired three times.",
-    characterIds: [30, 32, 9, 46, 48, 49, 66, 69, 71, 72, 81, 95]
+    characterIds: [30, 32, 9, 46, 48, 49, 66, 69, 71, 72, 81, 95, 99]
   },
   {
     name: "Late Bloomers",
@@ -288,7 +288,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Thrivers",
     type: "meta",
     description: "Characters who never became retired or inactive (must be created at least 3 months ago)",
-    characterIds: [11, 14, 57, 107, 123, 128, 137, 142]
+    characterIds: [11, 14, 57, 94, 107, 123, 128, 137, 142]
   },
   {
     name: "Generational Champions",
@@ -306,7 +306,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Generational Cutest",
     type: "generational",
     description: "The cutest main character from each generation, selected manually. There were some really close calls.",
-    characterIds: [15, 19, 26, 27, 35, 46, 58, 67, 92, 94, 122, 148, 164]
+    characterIds: [15, 19, 26, 27, 35, 46, 58, 67, 92, 94, 122, 148, 174]
   },
   {
     name: "Generational Least Cute",

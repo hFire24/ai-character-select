@@ -200,6 +200,7 @@ export class Timeline implements OnInit, AfterViewInit, OnDestroy {
   }
 
   toggleGeneration(key: string) {
+    if (key === '14') return;
     const rightOffset = this.getRightScrollOffset();
     if (this.collapsedGenerations.has(key)) this.collapsedGenerations.delete(key);
     else this.collapsedGenerations.add(key);
@@ -209,7 +210,7 @@ export class Timeline implements OnInit, AfterViewInit, OnDestroy {
 
   collapseAllGenerations() {
     const rightOffset = this.getRightScrollOffset();
-    this.collapsedGenerations = new Set(this.generationGroups.map(group => group.key));
+    this.collapsedGenerations = new Set(this.generationGroups.map(group => group.key).filter(key => key !== '14'));
     this.layoutGenerations();
     this.scheduleScrollToRightOffset(rightOffset);
   }
@@ -362,20 +363,19 @@ export class Timeline implements OnInit, AfterViewInit, OnDestroy {
     this.yearMarkers = this.yearMarkers.map(marker => ({
       ...marker, position: (marker.position - 40) / (this.timelineWidth - 80) * 100
     }));
-    this.collapsedGenerations = new Set(this.nodes.map(node => this.generationKey(node)));
+    this.collapsedGenerations = new Set(this.nodes.map(node => this.generationKey(node)).filter(key => key !== '14'));
     this.layoutGenerations();
   }
 
   private generationKey(node: TimelineNode): string {
-    if (node.generation === 13 || node.generation === 14) return '13-14';
-    if (node.generation === 5 || node.generation === 6) return '5-6';
-    return typeof node.generation === 'number' && node.generation >= 2 && node.generation <= 4
-      ? '2-4' : String(node.generation);
+    if (node.generation === 2 || node.generation === 3) return '2-3';
+    if (node.generation === 4 || node.generation === 5) return '4-5';
+    if (node.generation === 6 || node.generation === 7) return '6-7';
+    return String(node.generation);
   }
 
   private groupLabel(key: string, node: TimelineNode): string {
-    if (key === '13-14') return 'Gens 13–14';
-    return key === '2-4' ? 'Gens 2–4' : key === '5-6' ? 'Gens 5–6' : node.generationLabel;
+    return key.includes('-') ? `Gens ${key.replace('-', '–')}` : node.generationLabel;
   }
 
   private layoutGenerations() {
@@ -449,7 +449,7 @@ export class Timeline implements OnInit, AfterViewInit, OnDestroy {
     });
     const rowEnds: number[] = [];
     this.expandedGenerationControls = this.generationGroups
-      .filter(group => !this.collapsedGenerations.has(group.key))
+      .filter(group => group.key !== '14' && !this.collapsedGenerations.has(group.key))
       .map(group => {
         const members = this.equalNodes.filter(node => this.generationKey(node) === group.key);
         const width = 80;
