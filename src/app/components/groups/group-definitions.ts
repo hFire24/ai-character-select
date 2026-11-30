@@ -72,7 +72,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Separate Paired Characters",
     type: "canon",
     description: "Characters who also come in pairs but don't have a combined character card",
-    characterIds: [131, 132, 151, 152, 153, 154, 167, 171]
+    characterIds: [131, 132, 151, 152, 153, 154, 167, 171, 177, 178]
   },
   {
     name: "Gemstone Names",
@@ -90,7 +90,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Witch Hat Wearers",
     type: ["clothes", "hats"],
     description: "Characters known for wearing witch hats",
-    characterIds: [14, 20, 27, 67, 95, 120, 129, 138, 148, 149, 156, 168]
+    characterIds: [14, 20, 27, 67, 95, 120, 129, 138, 148, 149, 156, 168, 178]
   },
   {
     name: "Peaked Cap Wearers",
@@ -156,7 +156,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Purple Girls",
     type: "hair",
     description: "Characters known for having purple hair or being associated with the color purple",
-    characterIds: [28, 31, 72, 95, 119, 120, 125, 130, 140, 156, 158]
+    characterIds: [28, 31, 72, 95, 119, 120, 125, 130, 140, 156, 158, 178]
   },
   {
     name: "\"Onii-chan\" Sayers",
