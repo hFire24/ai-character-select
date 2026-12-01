@@ -74,3 +74,11 @@ npm run deploy
 ```
 
 The production build is configured for the `/ai-character-select/` base path.
+
+## License
+
+The software source code of AI Character Select is licensed under the [MIT License](LICENSE).
+
+Original characters, character designs, lore, illustrations, and other creative assets are excluded from the MIT License and are subject to the terms described in [LICENSE-ASSETS.md](LICENSE-ASSETS.md).
+
+The software is open source. The original characters and creative intellectual property are not licensed under MIT.
