@@ -210,7 +210,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Cute Anime Fans",
     type: "interest",
     description: "Characters who have an interest in cute anime (specific title or in general)",
-    characterIds: [5, 8, 13, 15, 25, 34, 38, 43, 66, 67, 77, 85, 86, 108, 155, 999]
+    characterIds: [5, 8, 13, 15, 25, 34, 38, 43, 66, 67, 77, 85, 86, 108, 155, 178, 999]
   },
   {
     name: "Cuteness Obsessors",
