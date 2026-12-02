@@ -21,10 +21,6 @@
     <button (click)="selectRandomCharacter(false, true)" style="background-color: #3B4CCA;">🧠 Random Character (For Answers)</button>
     <button (click)="selectRandomCharacter(true, true)">🎲 Random Character (All)</button>
   </div>
-  <label class="panic-mode">
-    <input #panicSwitch type="checkbox" role="switch" [checked]="panicMode" (change)="panicMode = panicSwitch.checked">
-    <span>Panic Mode</span>
-  </label>
 </header>
 <app-character-grid
   [showCharacterIds]="panicMode"
@@ -39,6 +35,10 @@
   (click)="resetAllChatLinks()"
   style="background-color: #FF4C4C"
 ><b>Reset All Chat Links</b></button>
+<label class="panic-mode">
+  <input #panicSwitch type="checkbox" role="switch" [checked]="panicMode" (change)="panicMode = panicSwitch.checked">
+  <span>Panic Mode</span>
+</label>
 <app-character-modal
   [showCharacterIds]="panicMode"
   *ngIf="selectedCharacter"
