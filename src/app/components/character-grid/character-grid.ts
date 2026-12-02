@@ -14,6 +14,7 @@ import { iconAssetPath, tallIconAssetPath } from '../../utils/character-assets';
   styleUrl: './character-grid.scss'
 })
 export class CharacterGrid {
+  @Input() showCharacterIds = false;
   @Input() filters: CharacterFilters = {
     activeChats: true,
     activeNoChats: false,

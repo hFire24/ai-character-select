@@ -21,7 +21,11 @@
       *ngFor="let c of filteredCharacters"
     >
       <div>
-        <img loading="lazy" [src]="assetPath(c.img)" [alt]="c.name" />
+        @if (showCharacterIds) {
+          <span class="roster-character-id">{{ c.id }}</span>
+        } @else {
+          <img loading="lazy" [src]="assetPath(c.img)" [alt]="c.name" />
+        }
         <strong>{{ c.name }}</strong>
         <span class="details-link" (click)="selectCharacter.emit(c)" (click)="close.emit()">Details</span>
         <a class="chat-link" [href]="getChatLink(c)" target="_blank">Chat</a>

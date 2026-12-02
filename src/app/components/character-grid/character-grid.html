@@ -27,7 +27,9 @@
         [style.color]="c.shortName === 'ChatGPT' ? 'white' : null"
         (click)="selectCharacter.emit(c)"
       >
-        @if (c.img && c.shortName !== 'ChatGPT') {
+        @if (showCharacterIds) {
+          <div class="tall-icon roster-character-id">{{ c.id }}</div>
+        } @else if (c.img && c.shortName !== 'ChatGPT') {
           <img loading="lazy" class="tall-icon" [appCharacterIcon]="c.img" [alt]="c.shortName" />
         } @else {
           <div class="question-mark">?</div>

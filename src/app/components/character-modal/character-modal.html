@@ -4,7 +4,9 @@
   (animationend)="onCardAnimationEnd($event)">
   <button id="closeModal" (click)="close.emit()">&times;</button>
   <div class="modalHeader">
-    @if (character.img) {
+    @if (showCharacterIds) {
+      <div class="modalImg roster-character-id" [class.tall]="useFullbody()">{{ character.id }}</div>
+    } @else if (character.img) {
       <img loading="lazy" class="modalImg" [class.tall]="useFullbody()" [src]="assetPath(character.img)" [alt]="character.name" />
     } @else {
       <div id="modalQuestionMark" class="question-mark">?</div>

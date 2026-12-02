@@ -22,6 +22,7 @@ const FALLBACK_MOOD: Mood = {
   styleUrl: './mood-modal.scss'
 })
 export class MoodModal {
+  @Input() showCharacterIds = false;
   @Input() mood: Mood = FALLBACK_MOOD;
   @Input() showInactive: boolean = false;
   @Input() showRetired: boolean = false;

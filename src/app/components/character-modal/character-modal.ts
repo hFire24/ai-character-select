@@ -59,6 +59,7 @@ const FALLBACK_CHARACTER: Character = {
   styleUrl: './character-modal.scss'
 })
 export class CharacterModal {
+  @Input() showCharacterIds = false;
   readonly moeThreshold = MOE_THRESHOLD;
   @Input() character: Character = FALLBACK_CHARACTER;
   @Output() close = new EventEmitter<void>();

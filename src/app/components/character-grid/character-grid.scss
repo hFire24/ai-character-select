@@ -18,3 +18,24 @@
     font-style: italic;
   }
 }
+
+.roster-character-id {
+  height: 100%;
+  font-size: 4.75rem;
+  color: #222;
+}
+
+@media (prefers-color-scheme: dark) {
+  .roster-character-id {
+    color: #fafafa;
+  }
+}
+
+@media (max-width: 800px) {
+  .roster-character-id {
+    flex: 0 0 60px;
+    height: 60px;
+    margin-right: 12px;
+    font-size: 1.65rem;
+  }
+}
