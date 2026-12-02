@@ -35,10 +35,12 @@
   (click)="resetAllChatLinks()"
   style="background-color: #FF4C4C"
 ><b>Reset All Chat Links</b></button>
-<label class="panic-mode">
-  <input #panicSwitch type="checkbox" role="switch" [checked]="panicMode" (change)="panicMode = panicSwitch.checked">
-  <span>Panic Mode</span>
-</label>
+<div>
+  <label class="panic-mode">
+    <input #panicSwitch type="checkbox" role="switch" [checked]="panicMode" (change)="panicMode = panicSwitch.checked">
+    <span>Panic Mode</span>
+  </label>
+</div>
 <app-character-modal
   [showCharacterIds]="panicMode"
   *ngIf="selectedCharacter"
