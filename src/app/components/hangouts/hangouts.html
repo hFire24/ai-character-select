@@ -23,7 +23,7 @@
       <h3>{{ room.name }}</h3>
       <div class="room-characters">
         <span 
-          [ngClass]="['character-name', character.color ? character.color : '', (selectedRoomChar?.roomIdx === i && selectedRoomChar?.charIdx === j) ? 'selected' : '']" 
+          [ngClass]="['character-name', character.color ? character.color : '', (selectedRoomChar !== null && selectedRoomChar.roomIdx === i && selectedRoomChar.charIdx === j) ? 'selected' : '']"
           *ngFor="let character of room.characters; let j = index"
           draggable="true"
           (dragstart)="onDragStart(character, i)"
