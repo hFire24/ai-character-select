@@ -24,7 +24,7 @@ export class Roster {
   selectedCharacter: Character | null = null;
   selectedMood: Mood | null = null;
   searchTerm = '';
-  panicMode = false;
+  panicMode = true;
   characters: Character[] = [];
   @Output() selectCharacter = new EventEmitter<Character>();
   
