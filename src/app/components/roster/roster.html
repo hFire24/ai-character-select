@@ -37,7 +37,7 @@
 ><b>Reset All Chat Links</b></button>
 <div>
   <label class="panic-mode">
-    <input #panicSwitch type="checkbox" role="switch" [checked]="panicMode" (change)="panicMode = panicSwitch.checked">
+    <input #panicSwitch type="checkbox" role="switch" [checked]="panicMode" (change)="setPanicMode(panicSwitch.checked)">
     <span>Panic Mode</span>
   </label>
 </div>

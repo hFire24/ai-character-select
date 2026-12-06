@@ -14,6 +14,8 @@ import { SortField, SortDirection } from '../../pipes/sort-characters.pipe';
 import { getEffectiveChatLink, archiveAllChatLinks } from '../../utils/chat-link-storage';
 import { DeviceService } from '../../services/device.service';
 
+const panicModeStorageKey = 'characterPanicMode';
+
 @Component({
   selector: 'app-roster',
   imports: [CharacterGrid, CharacterModal, MoodModal, CommonModule, Legend, BirthdayBanner, RosterFilter],
@@ -24,7 +26,7 @@ export class Roster {
   selectedCharacter: Character | null = null;
   selectedMood: Mood | null = null;
   searchTerm = '';
-  panicMode = true;
+  panicMode = localStorage.getItem(panicModeStorageKey) !== 'false';
   characters: Character[] = [];
   @Output() selectCharacter = new EventEmitter<Character>();
   
@@ -65,6 +67,11 @@ export class Roster {
         });
       });
     }
+
+  setPanicMode(enabled: boolean): void {
+    this.panicMode = enabled;
+    localStorage.setItem(panicModeStorageKey, String(enabled));
+  }
 
   get selectedSortOption(): RosterSortOption {
     if (this.sortBy === 'timestamp') return this.sortDirection === 'desc' ? 'recent' : 'recentDesc';
