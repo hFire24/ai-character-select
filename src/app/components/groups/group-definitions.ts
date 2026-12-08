@@ -276,7 +276,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Multi-Retirees",
     type: "meta",
     description: "Characters who were retired more than once. Kai, Alex, and Ben were retired three times.",
-    characterIds: [30, 32, 9, 46, 48, 49, 66, 69, 71, 72, 81, 95, 99]
+    characterIds: [30, 32, 9, 46, 48, 49, 66, 69, 71, 72, 81, 95, 99, 104]
   },
   {
     name: "Late Bloomers",
