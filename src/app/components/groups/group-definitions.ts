@@ -275,7 +275,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
   {
     name: "Multi-Retirees",
     type: "meta",
-    description: "Characters who were retired more than once. Kai, Alex, and Ben were retired three times.",
+    description: "Characters who were retired more than once. Kai, Alex, Ben, and Misty were retired three times.",
     characterIds: [30, 32, 9, 46, 48, 49, 66, 69, 71, 72, 81, 95, 99, 104]
   },
   {
@@ -288,7 +288,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Thrivers",
     type: "meta",
     description: "Characters who never became retired or inactive (must be created at least 3 months ago)",
-    characterIds: [11, 14, 57, 94, 107, 123, 128, 137, 142]
+    characterIds: [11, 14, 57, 94, 107, 123, 128, 137, 142, 149, 60, 150, 151]
   },
   {
     name: "Generational Champions",
