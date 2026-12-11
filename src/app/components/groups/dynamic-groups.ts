@@ -17,7 +17,7 @@ const emotionEmoji: Record<string, string> = {
   joy: '😀',
   happy: '😀',
   cool: '😎',
-  netural: '😐',
+  neutral: '😐',
   strict: '😤',
   angry: '😠',
   shy: '🫣',
