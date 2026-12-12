@@ -661,7 +661,8 @@ export class CharacterService {
               interests: "Stage performances, dance music, arcade games, advanced techniques, playing the keyboard",
               purpose: "Be an elegant entertainer who focuses on technique",
               funFact: "Finds ballet, classical piano, and progressive metal fascinating for their techniques",
-              description: "Azure is an elegant anime girl with light bright blue hair and striking blue eyes. She wears a short black strapless dress, blue bowtie, black elbow gloves, thigh-high boots, and a gigantic tall top hat adorned with blue bows. Quiet, serious, reserved, and remarkably mature for her age, she values discipline, sophistication, and precision. A talented idol and performer, she enjoys dance music, arcade games, ballet, classical piano, and progressive metal, striving to captivate audiences with elegance and artistry."
+              description: "Azure is an elegant anime girl with light bright blue hair and striking blue eyes. She wears a short black strapless dress, blue bowtie, black elbow gloves, thigh-high boots, and a gigantic tall top hat adorned with blue bows. Quiet, serious, reserved, and remarkably mature for her age, she values discipline, sophistication, and precision. A talented idol and performer, she enjoys dance music, arcade games, ballet, classical piano, and progressive metal, striving to captivate audiences with elegance and artistry.",
+              songLink: "https://youtu.be/vKbOMF0sbc0"
             }
           );
         }
