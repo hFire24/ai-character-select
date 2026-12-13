@@ -195,6 +195,7 @@ export class ChatManager implements OnInit {
 
   correctChatLink(character: Character, value: string): void {
     const link = value.trim();
+    if (link === getStoredChatLink(character)) return;
     if (!this.isValidChatLink(link)) {
       alert('Please enter a valid ChatGPT chat URL.');
       return;

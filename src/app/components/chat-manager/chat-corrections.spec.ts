@@ -71,6 +71,33 @@ describe('Character chat corrections', () => {
   });
   const snapshot = () => keys.map(key => localStorage.getItem(key + '-123'));
 
+  it('skips updates when the modal is submitted with the active URL', () => {
+    const modal = new CharacterModal({} as any, {} as any);
+    modal.character = character;
+    modal.loadChatLink();
+    const before = snapshot();
+    spyOn(window, 'prompt').and.returnValue(link);
+    const alert = spyOn(window, 'alert');
+    const emit = spyOn(modal.chatUpdated, 'emit');
+
+    modal.updateChatLink();
+
+    expect(modal.chatLink).toBe(link);
+    expect(snapshot()).toEqual(before);
+    expect(alert).not.toHaveBeenCalled();
+    expect(emit).not.toHaveBeenCalled();
+  });
+
+  it('skips saving when the pasted URL matches the active URL', () => {
+    const before = snapshot();
+    spyOn(window, 'prompt').and.returnValue(' ' + link + ' ');
+
+    component.editChatLink(character);
+
+    expect(snapshot()).toEqual(before);
+    expect(component.loadActiveChats).not.toHaveBeenCalled();
+  });
+
   it('changes nothing when link editing is cancelled', () => {
     const before = snapshot();
     spyOn(window, 'prompt').and.returnValue(null);

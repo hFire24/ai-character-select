@@ -97,14 +97,15 @@ export class CharacterModal {
     if (!this.chatOwnerReady) return;
     const oldLink = this.chatLink; // Store the current link before updating
     const newLink = prompt('Enter new chat link:', this.chatLink);
-    console.log('New link entered:', newLink);
     if (newLink) {
-      this.chatLink = newLink.trim() || this.statsCharacter.link;
+      const link = newLink.trim();
+      if (link === getStoredChatLink(this.statsCharacter)) return;
       // Validate and format the chat link
-      if (newLink && !this.isValidChatLink(newLink)) {
+      if (!this.isValidChatLink(link)) {
         alert('Invalid chat link format. Please enter a valid URL starting with https://');
         return;
       }
+      this.chatLink = link;
       saveChatLink(this.statsCharacter, this.chatLink, true);
       
       // Update timestamp when chat link is changed (not reset to default)
