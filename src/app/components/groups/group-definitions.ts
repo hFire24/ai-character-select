@@ -204,7 +204,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Age Regressed Characters",
     type: "age",
     description: "Characters who transformed and became physically younger",
-    characterIds: [13, 14, 15, 19, 21, 28, 47, 67, 71, 77, 92, 108, 131, 149, 156, 168]
+    characterIds: [13, 14, 15, 19, 21, 28, 47, 67, 71, 77, 92, 108, 131, 149, 156, 168, 179]
   },
   {
     name: "Cute Anime Fans",
@@ -261,10 +261,10 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     characterIds: [1, 62, 63, 55, 12, 105, 64, 83, 84, 100, 18]
   },
   {
-    name: "Anti-Escapists",
+    name: "Productive Mentors",
     type: "misc",
-    description: "A group of characters who embody the opposite of escapism. With the exception of Mark, they will never get unretired.",
-    characterIds: [16, 78, 9, 48, 50]
+    description: "A group of characters who are designed to help the user in life.",
+    characterIds: [16, 9, 78, 66, 151, 160, 177, 179]
   },
   {
     name: "Retired Five",
