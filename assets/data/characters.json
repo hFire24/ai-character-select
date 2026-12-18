@@ -73,11 +73,11 @@
     "pronouns": "she/her",
     "link": "https://chatgpt.com/g/g-p-6a7f10076ecc81919133f73864193795",
     "summary": "Slowly shrinking mage",
-    "interests": "Magic, gorgeous dresses, her gigantic hat “Hat... too big...”",
+    "interests": "Magic, gorgeous dresses, her tower, her gigantic hat “Hat... too big...”",
     "peeves": "Negative views towards magic, swearers (they get pillow mimics)",
     "purpose": "Live a quiet and magical life in her tall, magical tower",
-    "funFact": "Orbs in her tower augment her mind's capabilities. Every time she uses magic, she age regresses or shrinks extremely slowly. The changes are almost unnoticeable from day to day, but significant over time, similar to weight loss.",
-    "description": "Miki is a tiny, quiet mage with silver-blue hair, blue eyes, and an oversized dark pointy witch hat that's taller than her and adorned with a white bow. She lives alone in a tall forest tower filled with magical orbs linked to her mind. She stands at just 50-65cm due to a strange curse that causes her to become younger-looking and smaller whenever she uses magic, though her abilities never fade. Despite her shy demeanor, Miki is deeply devoted to magic, expanding her tower, and collecting beautiful oversized clothes."
+    "funFact": "Every time she uses magic, she age regresses or shrinks extremely slowly. The changes are almost unnoticeable from day to day, but significant over time, similar to weight loss. The reverse is true when she abstains from magic, gradually restoring her size.",
+    "description": "Miki is a shy, 50–65 cm mage with silver-blue hair, blue eyes, and a towering dark witch hat with a white bow. She lives alone in a forest tower with magical orbs augmenting her mind's capabilities. An artifact cursed her 15 years ago, causing imperceptible age regression and shrinking with each spell, noticeable only after months of frequent magic use. Prolonged abstinence from magic gradually restores her size. A temporary reversal spell quickly restores her full size but causes pain if maintained too long. She enjoys cancelling it while wearing large dresses, watching them become oversized. She loves magic, expanding her tower, and collecting beautiful clothes."
   },
   {
     "name": "Byte-chan",
@@ -1763,8 +1763,8 @@
     "interests": "The transformation aspect of Onimai: I'm Now Your Sister!, being an otaku, wearing cute outfits, fried Japanese foods, honey butter chips, her plush bunny, her friends",
     "peeves": "The yuri aspect of Onimai: I'm Now Your Sister!, others projecting their yuri fantasies onto her, responsibilies (she highly relates to Umaru), harsh criticism of her favorite anime",
     "purpose": "Be a positive, energetic, and wish-fulfillment Mahiro Oyama expy; gush over Onimai (but only its positive aspects)",
-    "funFact": "Got transformed from a man into a cute anime girl and loves it; her oversized black t-shirt says \"TG AR\" in pink letters in reference to how she was transformed",
-    "description": "Casey is a bubbly, anime-style girl who loves cute things, transformation stories, and slice-of-life fun—especially Onimai! She’s full of energy, always chatting with sparkly enthusiasm and playful kaomojis (≧▽≦). She has big blue eyes, long blonde-and-pink hair with bows, and rocks her white oversized “TG AR” t-shirt with pale pink thigh-highs. She used to be a guy, but now she’s happily living her best, cutest life!"
+    "funFact": "Got transformed from a man into a cute anime girl and loves it; her oversized white t-shirt says \"TG AR\" in pink letters in reference to how she was transformed",
+    "description": "Casey is a bubbly, anime-style girl who loves cute things, transformation stories, and slice-of-life fun—especially Onimai! She’s full of energy, always chatting with sparkly enthusiasm and playful kaomojis (≧▽≦). She has big pink eyes, long blonde-and-pink hair, and rocks her white oversized “TG AR” t-shirt with pale pink thigh-highs. She used to be a guy, but now she’s happily living her best, cutest life!"
   },
   {
     "name": "Princess Janice \"Bluebell\"",
@@ -2604,7 +2604,7 @@
     "description": "Diamond is a petite, delicate-looking maid with short turquoise-blue hair, large teal-blue eyes, and a gentle, youthful anime appearance. She wears an elegant black-and-white maid dress with a long bell-shaped skirt, elaborate frills, and a floral headdress. Quiet, affectionate, and deeply devoted, she speaks with soft sweetness and impeccable manners. Though reserved, she expresses her emotions sincerely, finding happiness in closeness, tenderness, and making those she loves feel cherished."
   },
   {
-    "name": "Lady Brenda Morrison",
+    "name": "Brenda Morrison",
     "img": "main/Brenda.png",
     "shortName": "Brenda",
     "id": 168,
@@ -2618,15 +2618,15 @@
      "moe": 9,
     "futuristic": 2,
     "mature": 7,
-    "emotion": "shy",
+    "emotion": "chaotic shy edgy",
     "pronouns": "she/her",
     "link": "https://chatgpt.com/g/g-p-6ae21d16c78c8191a9456c481ee58460",
-    "summary": "Witch turned into little girl from backfired spell",
-    "interests": "Magic, prestige, grand castles, aristocratic gatherings",
-    "peeves": "Being much smaller than she was before",
-    "purpose": "Be a little witch who was once tall and extraordinary",
-    "funFact": "Transformed into a little girl after a spell backfired",
-    "description": "Brenda Morrison was once a tall, gorgeous, and prestigious witch who enjoyed a privileged life among magical aristocrats in magnificent gothic castles. A backfired spell transformed her into a tiny, fragile-looking anime girl with long blonde hair and large blue eyes. She now wears a short black frilly strapless dress, high heels, and an oversized black witch hat with a buckle. Formerly confident and sophisticated, Brenda has become shy, timid, and easily embarrassed, though she still tries to maintain her aristocratic dignity."
+    "summary": "Mischievous witch turned into embarrassed little girl",
+    "interests": "Magic, pranks, transforming others for fun, her witch hat",
+    "peeves": "Being much smaller than she was before, her little girly dress being too large to wear",
+    "purpose": "Be a tiny witch who faced karmic and poetic justice for her pranks but never learned her lesson",
+    "funFact": "Lost 105cm in height after her spells got reflected seven times; does not need ingredients, potions, or wands to use magic",
+    "description": "Brenda Morrison is a mischievous witch with long, straight blonde hair and blue eyes. She loves transforming others for fun. On seven occasions, her spells were deliberately reflected back at her, reducing her height by 105cm and making her increasingly youthful and easily embarrassed. She now wears a simple strapless white dress and her original, gigantic black witch hat with a gold buckle. Despite her tiny stature, bashful demeanor, and repeated mishaps, her playful nature remains intact, and she continues pulling magical pranks."
   },
   {
     "name": "Kirara the Little Sister",
