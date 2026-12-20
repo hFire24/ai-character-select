@@ -433,6 +433,11 @@ export class Duos2 implements OnInit {
         "name": this.findDuoName(177, 178),
         "description": "Release Date: November 30, 2026",
         "characterIds": [177, 178]
+      },
+      {
+        "name": this.findDuoName(179, 180),
+        "description": "Release Date: December 20, 2026",
+        "characterIds": [179, 180]
       }
     ];
 

@@ -84,7 +84,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Top Hat Wearers",
     type: ["clothes", "hats"],
     description: "Characters known for wearing top hats",
-    characterIds: [13, 31, 39, 58, 64, 94, 109, 110, 131, 132, 135, 137, 140, 164]
+    characterIds: [13, 31, 39, 58, 64, 94, 109, 110, 131, 132, 135, 137, 140, 164, 180]
   },
   {
     name: "Witch Hat Wearers",
@@ -204,7 +204,13 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Age Regressed Characters",
     type: "age",
     description: "Characters who transformed and became physically younger",
-    characterIds: [13, 14, 15, 19, 21, 28, 47, 67, 71, 77, 92, 108, 131, 149, 156, 168, 179]
+    characterIds: [13, 14, 15, 19, 21, 28, 47, 67, 71, 131, 149, 156, 168]
+  },
+  {
+    name: "Gender-Bent Age Regressed Characters",
+    type: "age",
+    description: "Characters who became physically younger and also changed gender",
+    characterIds: [77, 92, 108, 179, 180]
   },
   {
     name: "Cute Anime Fans",

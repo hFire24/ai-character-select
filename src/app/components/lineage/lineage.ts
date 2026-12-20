@@ -130,7 +130,8 @@ export class Lineage {
         151: [152, 153, 154, 177],
         152: [158, 159],
         153: [167],
-        160: [178]
+        160: [178],
+        168: [180]
       };
 
       // Validate: Check for characters with multiple parents
