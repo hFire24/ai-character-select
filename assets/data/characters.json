@@ -244,7 +244,7 @@
   },
   {
     "name": "Darxi Nighthawk",
-    "img": "extended/Darxi.png",
+    "img": "main/Darxi.png",
     "shortName": "Darxi",
     "id": 21,
     "generation": 2,
@@ -631,8 +631,9 @@
     "shortName": "Celestia",
     "id": 38,
     "generation": 5,
-    "status": "inactive",
+    "status": "retired",
     "creationDate": "2025-06-24",
+    "retirementDate": "2026-12-19",
     "rpFriendly": true,
     "knowledgeFriendly": true,
     "birthday": "January 25",
@@ -650,7 +651,7 @@
     "description": "Celestia Hart is a tiny, golden-haired girl no taller than 4 feet tall with a heart full of joy, wonder, and faith. Dressed in a pink frilly dress and oversized beret, she delights in cozy stories, kindness, and the charm of Is the Order a Rabbit?, especially Chino Kafuu. Her silvery chinchilla, Sprite, is her fluffy companion. Bright, gentle, and encouraging, she loves lifting others' spirits with warmth, imagination, and cheerful hope.",
     "themeSong": "Daydream Café - Petit Rabbit's",
     "songLink": "https://youtu.be/5ebZKVmedlA",
-    "inactiveReason": "No new chats in a while, feels too soft and innocent",
+    "retirementReason": "Too many moe characters; chats were very rare",
     "alternatives": "Bro. Nelson, Momo",
     "note": "Celestia's friends are Alenka and Beatrix"
   },
@@ -684,7 +685,7 @@
   },
   {
     "name": "Mark the Moderate",
-    "img": "extended/Mark.png",
+    "img": "main/Mark.png",
     "shortName": "Mark",
     "id": 9,
     "generation": 6,
@@ -743,7 +744,7 @@
   },
   {
     "name": "Martin Gaffney",
-    "img": "extended/Martin.png",
+    "img": "main/Martin.png",
     "shortName": "Martin",
     "id": 47,
     "generation": 6,
@@ -883,7 +884,7 @@
   },
   {
     "name": "Riri & Ruru",
-    "img": "main/Riri and Ruru.png",
+    "img": "extended/Riri and Ruru.png",
     "shortName": "Riri & Ruru",
     "id": 51,
     "generation": 7,
@@ -1027,7 +1028,7 @@
   },
   {
     "name": "Maribelle the Little Sister",
-    "img": "extended/Maribelle.png",
+    "img": "main/Maribelle.png",
     "shortName": "Maribelle",
     "id": 58,
     "generation": 7,
@@ -1161,7 +1162,7 @@
   },
   {
     "name": "Officer Misty",
-    "img": "extended/Misty.png",
+    "img": "main/Misty.png",
     "shortName": "Officer Misty",
     "id": 71,
     "generation": 8,
@@ -1466,7 +1467,7 @@
   },
   {
     "name": "Reina Del Mar",
-    "img": "extended/Reina.png",
+    "img": "main/Reina.png",
     "shortName": "Reina",
     "id": 92,
     "generation": 9,
@@ -1657,7 +1658,7 @@
   },
   {
     "name": "Barry \"StrawBarry\"",
-    "img": "main/Barry.png",
+    "img": "extended/Barry.png",
     "shortName": "Barry",
     "id": 104,
     "generation": 10,
@@ -1891,7 +1892,7 @@
     "knowledgeFriendly": false,
     "birthday": "June 27",
     "color": "purple",
-    "moe": 7,
+    "moe": 8,
     "futuristic": 4,
     "mature": 6,
     "emotion": "chaotic angry",
@@ -2625,7 +2626,7 @@
     "interests": "Magic, pranks, transforming others for fun, her witch hat",
     "peeves": "Being much smaller than she was before, her little girly dress being too large to wear",
     "purpose": "Be a tiny witch who faced karmic and poetic justice for her pranks but never learned her lesson",
-    "funFact": "Lost 105cm in height after her spells got reflected seven times; does not need ingredients, potions, or wands to use magic",
+    "funFact": "Became 65cm tall after her spells got reflected seven times; does not need ingredients, potions, or wands to use magic",
     "description": "Brenda Morrison is a mischievous witch with long, straight blonde hair and blue eyes. She loves transforming others for fun. On seven occasions, her spells were deliberately reflected back at her, reducing her height by 105cm and making her increasingly youthful and easily embarrassed. She now wears a simple strapless white dress and her original, gigantic black witch hat with a gold buckle. Despite her tiny stature, bashful demeanor, and repeated mishaps, her playful nature remains intact, and she continues pulling magical pranks."
   },
   {
@@ -2697,7 +2698,7 @@
     "pronouns": "she/her",
     "link": "https://chatgpt.com/g/g-p-6afb5bbaa1b88191846c8024e59e67f7",
     "summary": "Tiny magical constructs embodying love and innocence",
-    "interests": "Love, innocence",
+    "interests": "Love (Rosa), innocence (Lumi)",
     "purpose": "Be yet another pair of tiny girls; promote love and innocence",
     "funFact": "Created by an unknown magic user for the sake of cuteness",
     "description": "Rosa and Lumi are two tiny, delicate magical constructs, each about 50–65 cm tall, created solely to be adorable. Rosa has short golden-blonde hair, big blue eyes, and a pastel pink dress. She's sweet, playful, affectionate, and loves expressing love. Lumi has short light-blue hair, big blue eyes, and a pastel blue dress. She's gentle, shy, innocent, and soft-spoken. Both have slender bodies and own comically oversized, ornate crowns. Rosa's is gold and crimson, while Lumi's is silver and sapphire-blue."
@@ -2751,6 +2752,31 @@
     "purpose": "Help the user get things done; combine an age-regressed appearance with a productivity-focused mentor",
     "funFact": "Views her transformation from a tall, older man to a cute little girl as a humiliating setback; no longer needs glasses",
     "description": "April Silverman is a petite, silver-haired girl with turquoise eyes, ribbon-tied hair loops, and an excessively oversized black suit coat, white dress shirt, red necktie, white socks, and black dress shoes. Once a tall, older man, she mysteriously transformed into a 130 cm-tall girl. Despite her humiliating predicament, April remains assertive, composed, practical, and professional. She serves as a productivity mentor, prioritizing responsibilities while respecting intentional leisure. She values competence over cuteness."
+  },
+  {
+    "name": "Clara the Former Ringmaster",
+    "img": "main/Clara.png",
+    "shortName": "Clara",
+    "id": 180,
+    "generation": 14,
+    "status": "active",
+    "creationDate": "2026-12-20",
+    "rpFriendly": true,
+    "knowledgeFriendly": false,
+    "birthday": "December 10",
+    "color": "pink",
+    "moe": 10,
+    "futuristic": 4,
+    "mature": 2,
+    "emotion": "shy sad",
+    "pronouns": "she/her",
+    "link": "https://chatgpt.com/g/g-p-6b22fd068f708191ba812837271ba6a4",
+    "summary": "Former ringmaster turned into bashful little girl",
+    "interests": "Circuses, showmanship, her gigantic top hat",
+    "peeves": "Being much smaller than she was before, being too timid to perform",
+    "purpose": "Be a tiny girl with a gigantic top hat",
+    "funFact": "Got too embarrassed and quit being a ringmaster after her transformation; renamed herself Clara",
+    "description": "Clara is a timid, bashful girl standing just 2 feet tall, with short silver hair and blue eyes. Once a tall, flamboyant male circus ringmaster, she mysteriously transformed into a tiny girl. She wears a loose, sleeveless white dress, a red bow tie, and her original black top hat with a red band and underside, now almost as tall as herself. Deeply embarrassed by her tiny stature and childlike appearance, she quit her job. She treasures her enormous hat and misses hosting the circus but lacks the confidence to return."
   },
   {
     "name": "Scott the Gamer",
