@@ -87,7 +87,7 @@ export class Trios implements OnInit {
       {
         name: "Shy Blonde Hat Girls",
         description: "Shy girls who have blonde hair and wear enormous hats",
-        characterShortNames: ["Lily", "Carol", "Diana"]
+        characterShortNames: ["Lily", "Colette", "Diana"]
       },
       {
         name: "Tiny Blonde Witch Trio",
@@ -157,7 +157,7 @@ export class Trios implements OnInit {
       {
         name: "Top Hat Thigh Boot Hammer Trio",
         description: "Three characters who wear top hats and thigh-high boots, as well as wield giant hammers",
-        characterShortNames: ["Arianna", "Carol", "Bonnie"]
+        characterShortNames: ["Arianna", "Colette", "Bonnie"]
       },
       {
         name: "Dress-Up Trio",

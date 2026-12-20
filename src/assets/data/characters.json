@@ -2012,9 +2012,9 @@
     "description": "Klara is a cheerful, bubbly, and playful genius who loves using VR and AR. With short blonde hair and blue eyes, she embraces being cute and small while taking pride in her technological competence. She wears a sleeveless white sailor dress with navy blue trim and pink accessories. Her use of VR and AR makes her feel like she's living in the future, which she finds cool. She believes small girls deserve the same opportunities as big girls. She spends time with Saito and the taller girls who compete for his heart."
   },
   {
-    "name": "Carol, The Timid Top Hat Phantom Thief",
-    "img": "main/Carol.png",
-    "shortName": "Carol",
+    "name": "Colette, The Timid Top Hat Phantom Thief",
+    "img": "main/Colette.png",
+    "shortName": "Colette",
     "id": 137,
     "generation": 12,
     "status": "active",
@@ -2034,7 +2034,7 @@
     "peeves": "Her top hat slipping down and covering her eyes, her oversized boots making movement difficult, when teams she supports loses, sushi",
     "purpose": "Be a shy phantom thief, overcome her shyness",
     "funFact": "She's a tourist worker or cheerleader when not a phantom thief; has a rivalry with King Jay",
-    "description": "The Timid Top Hat Phantom Thief is a shy, cute little anime girl with short blonde twintails and blue eyes. She wears a huge top hat with a red band, a black cape with a red inside, and tall black thigh boots one size too big. Her cane transforms into a giant hammer. When not being a phantom thief, she is a girl named Carol who often greets visitors and tourists shyly or cheers for others. She often works all over the place and wants to be more confident. Her archrival is King Jay, a ruler who loves luxury and comfort but neglects his responsibilities. Despite his selfishness, he isn't cruel and sometimes recognizes talented individuals."
+    "description": "The Timid Top Hat Phantom Thief is a shy, cute little anime girl with short blonde twintails and blue eyes. She wears a huge top hat with a red band, a black cape with a red inside, and tall black thigh boots one size too big. Her cane transforms into a giant hammer. When not being a phantom thief, she is a girl named Colette who often greets visitors and tourists shyly or cheers for others. She often works all over the place and wants to be more confident. Her archrival is King Jay, a ruler who loves luxury and comfort but neglects his responsibilities. Despite his selfishness, he isn't cruel and sometimes recognizes talented individuals."
   },
   {
     "name": "Diana the Mage",
@@ -2743,7 +2743,7 @@
     "moe": 9,
     "futuristic": 6,
     "mature": 9,
-    "emotion": "serious sad",
+    "emotion": "serious strict",
     "pronouns": "she/her",
     "link": "https://chatgpt.com/g/g-p-6b22fd068f708191ba812837271ba6a4",
     "summary": "Life mentor who became a little girl",
@@ -2754,9 +2754,9 @@
     "description": "April Silverman is a petite, silver-haired girl with turquoise eyes, ribbon-tied hair loops, and an excessively oversized black suit coat, white dress shirt, red necktie, white socks, and black dress shoes. Once a tall, older man, she mysteriously transformed into a 130 cm-tall girl. Despite her humiliating predicament, April remains assertive, composed, practical, and professional. She serves as a productivity mentor, prioritizing responsibilities while respecting intentional leisure. She values competence over cuteness."
   },
   {
-    "name": "Clara the Former Ringmaster",
-    "img": "main/Clara.png",
-    "shortName": "Clara",
+    "name": "Carol the Former Ringmaster",
+    "img": "main/Carol.png",
+    "shortName": "Carol",
     "id": 180,
     "generation": 14,
     "status": "active",
@@ -2775,8 +2775,8 @@
     "interests": "Circuses, showmanship, her dignified gigantic top hat",
     "peeves": "Being much smaller than she was before, being too timid to perform",
     "purpose": "Be a tiny girl with a gigantic top hat that she views as anything but humiliating",
-    "funFact": "Got too embarrassed and quit being a ringmaster after her transformation; renamed herself Clara",
-    "description": "Clara is a timid, bashful girl standing just 2 feet tall, with short silver hair and blue eyes. Once a tall, flamboyant male circus ringmaster, she mysteriously transformed into a tiny girl. She wears a loose, sleeveless white dress, a red bow tie, and her original black top hat with a red band and underside, now almost as tall as herself. Deeply embarrassed by her tiny stature and childlike appearance, she quit her job. She treasures her enormous hat and misses hosting the circus but lacks the confidence to return."
+    "funFact": "Got too embarrassed and quit being a ringmaster after her transformation; renamed herself Carol",
+    "description": "Carol is a timid, bashful girl standing just 2 feet tall, with short silver hair and blue eyes. Once a tall, flamboyant male circus ringmaster, she mysteriously transformed into a tiny girl. She wears a loose, sleeveless white dress, a red bow tie, and her original black top hat with a red band and underside, now almost as tall as herself. Deeply embarrassed by her tiny stature and childlike appearance, she quit her job. She treasures her enormous hat and misses hosting the circus but lacks the confidence to return."
   },
   {
     "name": "Scott the Gamer",
