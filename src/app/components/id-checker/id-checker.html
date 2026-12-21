@@ -50,7 +50,7 @@
           <div class="details-grid">
             <div class="detail-item" *ngIf="character.status !== undefined && character.status !== null && character.status !== ''">
               <span class="label">Status:</span>
-              <span class="value" [class]="'status-' + character.status">{{ character.status }}</span>
+              <span class="value" [class]="'status-' + character.status">{{ character.honorarySide && character.status === 'side' ? 'honorary side' : character.status }}</span>
             </div>
 
             <div class="detail-item" *ngIf="character.color !== undefined && character.color !== null && character.color !== ''">

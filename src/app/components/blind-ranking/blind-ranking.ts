@@ -55,7 +55,7 @@ export class BlindRanking {
 
   constructor() {
     this.savedSession.initialize(this);
-    this.characterService.getCharactersSplitTwins().subscribe((characters: Character[]) => {
+    this.characterService.getCharactersSplitTwins('side').subscribe((characters: Character[]) => {
       this.allCharacters = [...characters, ...this.characterService.getBonusCharacters()];
     });
   }

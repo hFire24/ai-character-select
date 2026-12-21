@@ -63,8 +63,8 @@ export class BirthdayCalendar implements OnInit {
 
   loadCharacters() {
     forkJoin({
-      original: this.characterService.getCharacters(),
-      split: this.characterService.getCharactersSplitTwins()
+      original: this.characterService.getCharacters('side'),
+      split: this.characterService.getCharactersSplitTwins('side')
     }).subscribe(({ original, split }) => {
       this.originalCharacters = original;
       this.allCharacters = split;

@@ -62,7 +62,7 @@ describe('IdChecker', () => {
     component.searchId = '11';
     component.searchById();
 
-    expect(characterService.getCharacter).toHaveBeenCalledWith(11);
+    expect(characterService.getCharacter).toHaveBeenCalledWith(11, 'side');
     expect(component.character).toEqual(mockCharacter);
     expect(component.notFound).toBe(false);
     expect(component.searched).toBe(true);

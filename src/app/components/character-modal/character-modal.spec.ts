@@ -26,6 +26,23 @@ describe('CharacterModal', () => {
     expect(component).toBeTruthy();
   });
 
+  it('shows an Honorary Side character from a side view as retired', () => {
+    const character = {
+      ...component.character,
+      id: 2,
+      status: 'side',
+      honorarySide: true,
+      tier: 6
+    };
+    fixture.componentRef.setInput('character', character);
+    fixture.detectChanges();
+
+    expect(component.statsCharacter.status).toBe('retired');
+    expect(component.character.tier).toBe(7);
+    expect(fixture.nativeElement.querySelector('.retired-banner')?.textContent.trim()).toBe('Retired');
+    expect(character.status).toBe('side');
+  });
+
   describe('isValidChatLink', () => {
     it('accepts a ChatGPT chat link with a query string after the chat id', () => {
       expect(

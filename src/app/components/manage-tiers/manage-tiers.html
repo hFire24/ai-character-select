@@ -150,7 +150,7 @@
 
           <div class="metadata">
             <span>ID: {{ character.id }}</span>
-            <span>{{ character.status }}</span>
+            <span>{{ character.honorarySide && character.status === 'side' ? 'honorary side' : character.status }}</span>
           </div>
 
           <label class="tier-control">

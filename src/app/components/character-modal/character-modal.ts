@@ -1,6 +1,6 @@
 import { useTallIconAssetPath } from '../../utils/character-assets';
 import { Component, Input, Output, EventEmitter } from '@angular/core';
-import { Character, CharacterService } from '../../services/character.service';
+import { asRetiredHonorarySide, Character, CharacterService } from '../../services/character.service';
 import { DeviceService } from '../../services/device.service';
 import { CommonModule } from '@angular/common';
 import {
@@ -61,7 +61,16 @@ const FALLBACK_CHARACTER: Character = {
 export class CharacterModal {
   @Input() showCharacterIds = false;
   readonly moeThreshold = MOE_THRESHOLD;
-  @Input() character: Character = FALLBACK_CHARACTER;
+  private modalCharacter: Character = FALLBACK_CHARACTER;
+
+  @Input()
+  set character(character: Character) {
+    this.modalCharacter = asRetiredHonorarySide(character);
+  }
+
+  get character(): Character {
+    return this.modalCharacter;
+  }
   @Output() close = new EventEmitter<void>();
   @Output() chatUpdated = new EventEmitter<void>();
 

@@ -9,6 +9,7 @@ export type Character = {
   id: number;
   generation: number;
   status: string;
+  honorarySide?: boolean;
   parentId?: number;
   relatedIds?: number[];
   tier: number; // New field for tier level
@@ -45,6 +46,16 @@ export type Character = {
   banReason?: any;
   inspiredBy?: number; // Optional field for character ID that inspired this character
   note?: string;
+}
+
+type HonorarySideTreatment = 'retired' | 'side';
+
+export function asRetiredHonorarySide(character: Character): Character {
+  if (!character.honorarySide) return character;
+  if (character.status === 'inactive side') return { ...character, status: 'retired' };
+  if (character.status !== 'side') return character;
+  // Side tiers 6 and 7 correspond to retired tiers 7 and 8.
+  return { ...character, status: 'retired', tier: character.tier + 1 };
 }
 
 export interface DuoPair {
@@ -262,9 +273,12 @@ export class CharacterService {
     }
   }
 
-  private applyTierRules(characters: Character[]): Character[] {
-    characters = this.applyInheritedSideStatuses(characters);
-    const overrides = this.getTierOverrides();
+  private applyTierRules(
+    characters: Character[],
+    honorarySideTreatment: HonorarySideTreatment,
+    overrides: Record<string, number> = this.getTierOverrides()
+  ): Character[] {
+    characters = this.applyInheritedSideStatuses(characters, honorarySideTreatment);
 
     return characters.map(character => {
       const defaultTier = this.getDefaultTierForCharacter(character);
@@ -274,17 +288,40 @@ export class CharacterService {
         ? tierOverride
         : defaultTier;
 
-      return { ...character, tier };
+      const rankedCharacter = { ...character, tier };
+      return honorarySideTreatment === 'retired'
+        ? asRetiredHonorarySide(rankedCharacter)
+        : rankedCharacter;
     });
   }
 
-  private applyInheritedSideStatuses(characters: Character[]): Character[] {
+  private applyInheritedSideStatuses(
+    characters: Character[],
+    honorarySideTreatment: HonorarySideTreatment
+  ): Character[] {
     const charactersById = new Map(characters.map(character => [character.id, character]));
+    const honorarySideStatuses = new Map<number, 'side' | 'inactive side'>();
+    for (const character of characters) {
+      const status = character.status.toLowerCase();
+      if (status !== 'active' && status !== 'inactive') continue;
+      for (const id of character.relatedIds ?? []) {
+        if (charactersById.get(id)?.status.toLowerCase() !== 'retired') continue;
+        if (status === 'active') honorarySideStatuses.set(id, 'side');
+        else if (!honorarySideStatuses.has(id)) honorarySideStatuses.set(id, 'inactive side');
+      }
+    }
     const resolvedStatuses = new Map<number, string>();
 
     const resolveStatus = (character: Character, resolving = new Set<number>()): string => {
       const cachedStatus = resolvedStatuses.get(character.id);
       if (cachedStatus) return cachedStatus;
+
+      const honorarySideStatus = honorarySideStatuses.get(character.id);
+      if (honorarySideStatus) {
+        const status = honorarySideTreatment === 'retired' ? 'retired' : honorarySideStatus;
+        resolvedStatuses.set(character.id, status);
+        return status;
+      }
 
       const storedStatus = character.status.toLowerCase();
       const isSideCharacter = storedStatus === 'side' || storedStatus.endsWith(' side');
@@ -313,7 +350,8 @@ export class CharacterService {
 
     return characters.map(character => ({
       ...character,
-      status: resolveStatus(character)
+      honorarySide: honorarySideStatuses.has(character.id),
+      status: honorarySideStatuses.get(character.id) ?? resolveStatus(character)
     }));
   }
 
@@ -333,24 +371,21 @@ export class CharacterService {
     localStorage.removeItem(this.tierOverridesStorageKey);
   }
 
-  getCharacter(id: number): Observable<Character> {
+  getCharacter(id: number, honorarySideTreatment: HonorarySideTreatment = 'retired'): Observable<Character> {
     return this.http.get<Character[]>('assets/data/characters.json').pipe(
-      map(characters => this.applyTierRules(characters).find(char => char.id === id)!)
+      map(characters => this.applyTierRules(characters, honorarySideTreatment).find(char => char.id === id)!)
     );
   }
 
-  getCharacters(): Observable<Character[]> {
+  getCharacters(honorarySideTreatment: HonorarySideTreatment = 'retired'): Observable<Character[]> {
     return this.http.get<Character[]>('assets/data/characters.json').pipe(
-      map(characters => this.applyTierRules(characters))
+      map(characters => this.applyTierRules(characters, honorarySideTreatment))
     );
   }
 
-  getDefaultCharacters(): Observable<Character[]> {
+  getDefaultCharacters(honorarySideTreatment: HonorarySideTreatment = 'retired'): Observable<Character[]> {
     return this.http.get<Character[]>('assets/data/characters.json').pipe(
-      map(characters => this.applyInheritedSideStatuses(characters).map(character => ({
-        ...character,
-        tier: this.getDefaultTierForCharacter(character)
-      })))
+      map(characters => this.applyTierRules(characters, honorarySideTreatment, {}))
     );
   }
 
@@ -420,8 +455,8 @@ export class CharacterService {
     });
   }
 
-  getCharactersSplitTwins(): Observable<Character[]> {
-    return this.getCharacters().pipe(
+  getCharactersSplitTwins(honorarySideTreatment: HonorarySideTreatment = 'retired'): Observable<Character[]> {
+    return this.getCharacters(honorarySideTreatment).pipe(
       switchMap(characters => {
         const splitCharacters: Character[] = [...characters];
         

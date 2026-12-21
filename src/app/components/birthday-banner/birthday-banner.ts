@@ -36,7 +36,7 @@ export class BirthdayBanner implements OnInit {
       return;
     }
 
-    this.characterService.getCharacters().subscribe((characters: Character[]) => {
+    this.characterService.getCharacters('side').subscribe((characters: Character[]) => {
       this.birthdayCharacters = characters.filter(char => {
         if (!char.birthday || char.status.includes('retired')) return false;
         

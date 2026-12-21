@@ -56,7 +56,7 @@ export class IdChecker {
 
   private searchInCurrentMode(id: number, callback?: (found: boolean) => void) {
     if (this.splitTwinsMode) {
-      this.characterService.getCharactersSplitTwins().subscribe((characters) => {
+      this.characterService.getCharactersSplitTwins('side').subscribe((characters) => {
         const char = characters.find(c => c.id === id);
         if (char) {
           this.character = char;
@@ -74,7 +74,7 @@ export class IdChecker {
         }
       });
     } else {
-      this.characterService.getCharacter(id).subscribe((char) => {
+      this.characterService.getCharacter(id, 'side').subscribe((char) => {
         if (char) {
           this.character = char;
           this.notFound = false;

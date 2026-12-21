@@ -269,8 +269,8 @@ export class ManageTiers {
 
   private loadCharacters(): void {
     forkJoin({
-      characters: this.characterService.getCharacters(),
-      defaultCharacters: this.characterService.getDefaultCharacters()
+      characters: this.characterService.getCharacters('side'),
+      defaultCharacters: this.characterService.getDefaultCharacters('side')
     }).subscribe(({ characters, defaultCharacters }) => {
       const defaultTiers = new Map(defaultCharacters.map(character => [character.id, character.tier]));
 
