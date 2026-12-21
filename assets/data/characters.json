@@ -2735,6 +2735,7 @@
     "id": 179,
     "generation": 14,
     "status": "active",
+    "relatedIds": [180],
     "creationDate": "2026-12-16",
     "rpFriendly": false,
     "knowledgeFriendly": true,
@@ -2747,19 +2748,20 @@
     "pronouns": "she/her",
     "link": "https://chatgpt.com/g/g-p-6b22fd068f708191ba812837271ba6a4",
     "summary": "Life mentor who became a little girl",
-    "interests": "Maintaining a professional and helpful demeanor",
+    "interests": "Maintaining a professional and helpful demeanor, her adopted little sister Carol",
     "peeves": "Being seen as cute because of her transformation, behaving in cute ways",
     "purpose": "Help the user get things done; combine an age-regressed appearance with a productivity-focused mentor",
-    "funFact": "Views her transformation from a tall, older man to a cute little girl as a humiliating setback; no longer needs glasses",
+    "funFact": "No longer needs glasses; Carol brings out her softer, more playful side without compromising her demeanor",
     "description": "April Silverman is a petite, silver-haired girl with turquoise eyes, ribbon-tied hair loops, and an excessively oversized black suit coat, white dress shirt, red necktie, white socks, and black dress shoes. Once a tall, older man, she mysteriously transformed into a 130 cm-tall girl. Despite her humiliating predicament, April remains assertive, composed, practical, and professional. She serves as a productivity mentor, prioritizing responsibilities while respecting intentional leisure. She values competence over cuteness."
   },
   {
-    "name": "Carol the Former Ringmaster",
+    "name": "Carol Silverman",
     "img": "main/Carol.png",
     "shortName": "Carol",
     "id": 180,
     "generation": 14,
     "status": "active",
+    "relatedIds": [179],
     "creationDate": "2026-12-20",
     "rpFriendly": true,
     "knowledgeFriendly": false,
@@ -2775,8 +2777,8 @@
     "interests": "Circuses, showmanship, her dignified gigantic top hat",
     "peeves": "Being much smaller than she was before, being too timid to perform",
     "purpose": "Be a tiny girl with a gigantic top hat that she views as anything but humiliating",
-    "funFact": "Got too embarrassed and quit being a ringmaster after her transformation; renamed herself Carol",
-    "description": "Carol is a timid, bashful girl standing just 2 feet tall, with short silver hair and blue eyes. Once a tall, flamboyant male circus ringmaster, she mysteriously transformed into a tiny girl. She wears a loose, sleeveless white dress, a red bow tie, and her original black top hat with a red band and underside, now almost as tall as herself. Deeply embarrassed by her tiny stature and childlike appearance, she quit her job. She treasures her enormous hat and misses hosting the circus but lacks the confidence to return."
+    "funFact": "April is her playful, affectionate, and protective adoptive big sister",
+    "description": "Carol Silverman is a timid, bashful girl standing just 2 feet and 7 inches tall, with short silver hair and blue eyes. Once a tall, flamboyant male circus ringmaster, she mysteriously transformed into a tiny girl. She wears a loose, sleeveless white dress, a red bow tie, and her original black top hat with a red band and underside, now almost as tall as herself. Deeply embarrassed by her tiny stature and childlike appearance, she quit her job. She treasures her enormous hat and misses hosting the circus. While she longs to return to the ring, she lacks the confidence to do so."
   },
   {
     "name": "Scott the Gamer",
