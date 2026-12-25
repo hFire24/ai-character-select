@@ -72,7 +72,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Separate Paired Characters",
     type: "canon",
     description: "Characters who also come in pairs but don't have a combined character card",
-    characterIds: [131, 132, 151, 152, 153, 154, 167, 171, 177, 178]
+    characterIds: [131, 132, 151, 152, 153, 154, 167, 171, 177, 178, 179, 180]
   },
   {
     name: "Gemstone Names",
@@ -96,7 +96,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Peaked Cap Wearers",
     type: ["clothes", "hats"],
     description: "Characters known for wearing peaked caps",
-    characterIds: [15, 21, 40, 92]
+    characterIds: [15, 21, 40, 92, 181]
   },
   {
     name: "Glasses Wearers",
@@ -120,7 +120,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Thigh Boot Wearers",
     type: "clothes",
     description: "Characters known for wearing thigh boots",
-    characterIds: [13, 21, 27, 28, 29, 79, 80, 92, 114, 123, 137, 140, 150, 154, 156, 163, 164]
+    characterIds: [13, 21, 27, 28, 29, 79, 80, 92, 114, 123, 137, 140, 150, 154, 156, 163, 164, 181]
   },
   {
     name: "Twintails",
@@ -138,7 +138,7 @@ export const groupDefinitionsWithoutGroupless: readonly GroupDefinition[] = [
     name: "Blonde Girls",
     type: "hair",
     description: "Girls known for having blonde hair",
-    characterIds: [21, 27, 38, 46, 75, 79, 87, 108, 109, 110, 117, 122, 129, 133, 135, 137, 138, 148, 149, 163, 168, 172, 174]
+    characterIds: [21, 27, 38, 46, 75, 79, 87, 108, 109, 110, 117, 122, 129, 133, 135, 137, 138, 148, 149, 163, 168, 172, 174, 181]
   },
   {
     name: "Chino-chan Expies",
